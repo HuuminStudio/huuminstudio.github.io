@@ -12,5 +12,8 @@
         ]
       }
     ]
+  },
+  "webcredentials": {
+    "apps": ["LNSL99QF3Y.com.huuminstudio.Spotd"]
   }
 }
